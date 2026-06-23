@@ -1,0 +1,615 @@
+﻿Loan_ID,Gender,Married,Dependents,Education,Self_Employed,Income_Category,Applicant_Income,Coapplicant_Income,Total_Income,Loan_Amount,Loan_Amount_Term,Credit_History,Property_Area,Loan_Status,Applicant_Income_Outliers
+LP001002,Male,No,0,Graduate,No,Medium Income,5849,0,5849,128,360,1,Urban,Y,Normal
+LP001003,Male,Yes,1,Graduate,No,Medium Income,4583,1508,6091,128,360,1,Rural,N,Outlier
+LP001005,Male,Yes,0,Graduate,Yes,Low Income,3000,0,3000,66,360,1,Urban,Y,Outlier
+LP001006,Male,Yes,0,Not Graduate,No,Medium Income,2583,2358,4941,120,360,1,Urban,Y,Outlier
+LP001008,Male,No,0,Graduate,No,Medium Income,6000,0,6000,141,360,1,Urban,Y,Normal
+LP001011,Male,Yes,2,Graduate,Yes,High Income,5417,4196,9613,267,360,1,Urban,Y,Outlier
+LP001013,Male,Yes,0,Not Graduate,No,Medium Income,2333,1516,3849,95,360,1,Urban,Y,Outlier
+LP001014,Male,Yes,3,Graduate,No,Medium Income,3036,2504,5540,158,360,0,Semiurban,N,Outlier
+LP001018,Male,Yes,2,Graduate,No,Medium Income,4006,1526,5532,168,360,1,Urban,Y,Outlier
+LP001020,Male,Yes,1,Graduate,No,High Income,12841,10968,23809,349,360,1,Semiurban,N,Outlier
+LP001024,Male,Yes,2,Graduate,No,Medium Income,3200,700,3900,70,360,1,Urban,Y,Outlier
+LP001027,Male,Yes,2,Graduate,No,Medium Income,2500,1840,4340,109,360,1,Urban,Y,Outlier
+LP001028,Male,Yes,2,Graduate,No,High Income,3073,8106,11179,200,360,1,Urban,Y,Outlier
+LP001029,Male,No,0,Graduate,No,Medium Income,1853,2840,4693,114,360,1,Rural,N,Outlier
+LP001030,Male,Yes,2,Graduate,No,Low Income,1299,1086,2385,17,120,1,Urban,Y,Outlier
+LP001032,Male,No,0,Graduate,No,Medium Income,4950,0,4950,125,360,1,Urban,Y,Outlier
+LP001034,Male,No,1,Not Graduate,No,Medium Income,3596,0,3596,100,240,1,Urban,Y,Outlier
+LP001036,Female,No,0,Graduate,No,Medium Income,3510,0,3510,76,360,0,Urban,N,Outlier
+LP001038,Male,Yes,0,Not Graduate,No,Medium Income,4887,0,4887,133,360,1,Rural,N,Outlier
+LP001041,Male,Yes,0,Graduate,No,Medium Income,2600,3500,6100,115,360,1,Urban,Y,Outlier
+LP001043,Male,Yes,0,Not Graduate,No,Medium Income,7660,0,7660,104,360,0,Urban,N,Normal
+LP001046,Male,Yes,1,Graduate,No,High Income,5955,5625,11580,315,360,1,Urban,Y,Normal
+LP001047,Male,Yes,0,Not Graduate,No,Medium Income,2600,1911,4511,116,360,0,Semiurban,N,Outlier
+LP001050,Male,Yes,2,Not Graduate,No,Medium Income,3365,1917,5282,112,360,0,Rural,N,Outlier
+LP001052,Male,Yes,1,Graduate,No,Medium Income,3717,2925,6642,151,360,1,Semiurban,N,Outlier
+LP001066,Male,Yes,0,Graduate,Yes,High Income,9560,0,9560,191,360,1,Semiurban,Y,Normal
+LP001068,Male,Yes,0,Graduate,No,Medium Income,2799,2253,5052,122,360,1,Semiurban,Y,Outlier
+LP001073,Male,Yes,2,Not Graduate,No,Medium Income,4226,1040,5266,110,360,1,Urban,Y,Outlier
+LP001086,Male,No,0,Not Graduate,No,Low Income,1442,0,1442,35,360,1,Urban,N,Outlier
+LP001087,Female,No,2,Graduate,No,Medium Income,3750,2083,5833,120,360,1,Semiurban,Y,Outlier
+LP001091,Male,Yes,1,Graduate,No,Medium Income,4166,3369,7535,201,360,1,Urban,N,Outlier
+LP001095,Male,No,0,Graduate,No,Medium Income,3167,0,3167,74,360,1,Urban,N,Outlier
+LP001097,Male,No,1,Graduate,Yes,Medium Income,4692,0,4692,106,360,1,Rural,N,Outlier
+LP001098,Male,Yes,0,Graduate,No,Medium Income,3500,1667,5167,114,360,1,Semiurban,Y,Outlier
+LP001100,Male,No,3,Graduate,No,High Income,12500,3000,15500,320,360,1,Rural,N,Outlier
+LP001106,Male,Yes,0,Graduate,No,Medium Income,2275,2067,4342,128,360,1,Urban,Y,Outlier
+LP001109,Male,Yes,0,Graduate,No,Medium Income,1828,1330,3158,100,360,0,Urban,N,Outlier
+LP001112,Female,Yes,0,Graduate,No,Medium Income,3667,1459,5126,144,360,1,Semiurban,Y,Outlier
+LP001114,Male,No,0,Graduate,No,High Income,4166,7210,11376,184,360,1,Urban,Y,Outlier
+LP001116,Male,No,0,Not Graduate,No,Medium Income,3748,1668,5416,110,360,1,Semiurban,Y,Outlier
+LP001119,Male,No,0,Graduate,No,Medium Income,3600,0,3600,80,360,1,Urban,N,Outlier
+LP001120,Male,No,0,Graduate,No,Medium Income,1800,1213,3013,47,360,1,Urban,Y,Outlier
+LP001123,Male,Yes,0,Graduate,No,Low Income,2400,0,2400,75,360,1,Urban,Y,Outlier
+LP001131,Male,Yes,0,Graduate,No,Medium Income,3941,2336,6277,134,360,1,Semiurban,Y,Outlier
+LP001136,Male,Yes,0,Not Graduate,Yes,Medium Income,4695,0,4695,96,360,1,Urban,Y,Outlier
+LP001137,Female,No,0,Graduate,No,Medium Income,3410,0,3410,88,360,1,Urban,Y,Outlier
+LP001138,Male,Yes,1,Graduate,No,Medium Income,5649,0,5649,44,360,1,Urban,Y,Outlier
+LP001144,Male,Yes,0,Graduate,No,Medium Income,5821,0,5821,144,360,1,Urban,Y,Normal
+LP001146,Female,Yes,0,Graduate,No,Medium Income,2645,3440,6085,120,360,0,Urban,N,Outlier
+LP001151,Female,No,0,Graduate,No,Medium Income,4000,2275,6275,144,360,1,Semiurban,Y,Outlier
+LP001155,Female,Yes,0,Not Graduate,No,Medium Income,1928,1644,3572,100,360,1,Semiurban,Y,Outlier
+LP001157,Female,No,0,Graduate,No,Medium Income,3086,0,3086,120,360,1,Semiurban,Y,Outlier
+LP001164,Female,No,0,Graduate,No,Medium Income,4230,0,4230,112,360,1,Semiurban,N,Outlier
+LP001179,Male,Yes,2,Graduate,No,Medium Income,4616,0,4616,134,360,1,Urban,N,Outlier
+LP001186,Female,Yes,1,Graduate,Yes,High Income,11500,0,11500,286,360,0,Urban,N,Outlier
+LP001194,Male,Yes,2,Graduate,No,Medium Income,2708,1167,3875,97,360,1,Semiurban,Y,Outlier
+LP001195,Male,Yes,0,Graduate,No,Medium Income,2132,1591,3723,96,360,1,Semiurban,Y,Outlier
+LP001197,Male,Yes,0,Graduate,No,Medium Income,3366,2200,5566,135,360,1,Rural,N,Outlier
+LP001198,Male,Yes,1,Graduate,No,High Income,8080,2250,10330,180,360,1,Urban,Y,Normal
+LP001199,Male,Yes,2,Not Graduate,No,Medium Income,3357,2859,6216,144,360,1,Urban,Y,Outlier
+LP001205,Male,Yes,0,Graduate,No,Medium Income,2500,3796,6296,120,360,1,Urban,Y,Outlier
+LP001206,Male,Yes,3,Graduate,No,Medium Income,3029,0,3029,99,360,1,Urban,Y,Outlier
+LP001207,Male,Yes,0,Not Graduate,Yes,Medium Income,2609,3449,6058,165,180,0,Rural,N,Outlier
+LP001213,Male,Yes,1,Graduate,No,Medium Income,4945,0,4945,128,360,0,Rural,N,Outlier
+LP001222,Female,No,0,Graduate,No,Medium Income,4166,0,4166,116,360,0,Semiurban,N,Outlier
+LP001225,Male,Yes,0,Graduate,No,High Income,5726,4595,10321,258,360,1,Semiurban,N,Outlier
+LP001228,Male,No,0,Not Graduate,No,Medium Income,3200,2254,5454,126,180,0,Urban,N,Outlier
+LP001233,Male,Yes,1,Graduate,No,High Income,10750,0,10750,312,360,1,Urban,Y,Outlier
+LP001238,Male,Yes,3,Not Graduate,Yes,Medium Income,7100,0,7100,125,60,1,Urban,Y,Normal
+LP001241,Female,No,0,Graduate,No,Medium Income,4300,0,4300,136,360,0,Semiurban,N,Outlier
+LP001243,Male,Yes,0,Graduate,No,Medium Income,3208,3066,6274,172,360,1,Urban,Y,Outlier
+LP001245,Male,Yes,2,Not Graduate,Yes,Medium Income,1875,1875,3750,97,360,1,Semiurban,Y,Outlier
+LP001248,Male,No,0,Graduate,No,Medium Income,3500,0,3500,81,300,1,Semiurban,Y,Outlier
+LP001250,Male,Yes,3,Not Graduate,No,Medium Income,4755,0,4755,95,360,0,Semiurban,N,Outlier
+LP001253,Male,Yes,3,Graduate,Yes,Medium Income,5266,1774,7040,187,360,1,Semiurban,Y,Outlier
+LP001255,Male,No,0,Graduate,No,Medium Income,3750,0,3750,113,480,1,Urban,N,Outlier
+LP001256,Male,No,0,Graduate,No,Medium Income,3750,4750,8500,176,360,1,Urban,N,Outlier
+LP001259,Male,Yes,1,Graduate,Yes,Medium Income,1000,3022,4022,110,360,1,Urban,N,Outlier
+LP001263,Male,Yes,3,Graduate,No,Medium Income,3167,4000,7167,180,300,0,Semiurban,N,Outlier
+LP001264,Male,Yes,3,Not Graduate,Yes,Medium Income,3333,2166,5499,130,360,1,Semiurban,Y,Outlier
+LP001265,Female,No,0,Graduate,No,Medium Income,3846,0,3846,111,360,1,Semiurban,Y,Outlier
+LP001266,Male,Yes,1,Graduate,Yes,Low Income,2395,0,2395,128,360,1,Semiurban,Y,Outlier
+LP001267,Female,Yes,2,Graduate,No,Medium Income,1378,1881,3259,167,360,1,Urban,N,Outlier
+LP001273,Male,Yes,0,Graduate,No,Medium Income,6000,2250,8250,265,360,1,Semiurban,N,Normal
+LP001275,Male,Yes,1,Graduate,No,Medium Income,3988,0,3988,50,240,1,Urban,Y,Outlier
+LP001279,Male,No,0,Graduate,No,Medium Income,2366,2531,4897,136,360,1,Semiurban,Y,Outlier
+LP001280,Male,Yes,2,Not Graduate,No,Medium Income,3333,2000,5333,99,360,1,Semiurban,Y,Outlier
+LP001282,Male,Yes,0,Graduate,No,Medium Income,2500,2118,4618,104,360,1,Semiurban,Y,Outlier
+LP001289,Male,No,0,Graduate,No,Medium Income,8566,0,8566,210,360,1,Urban,Y,Normal
+LP001310,Male,Yes,0,Graduate,No,High Income,5695,4167,9862,175,360,1,Semiurban,Y,Outlier
+LP001316,Male,Yes,0,Graduate,No,Medium Income,2958,2900,5858,131,360,1,Semiurban,Y,Outlier
+LP001318,Male,Yes,2,Graduate,No,High Income,6250,5654,11904,188,180,1,Semiurban,Y,Normal
+LP001319,Male,Yes,2,Not Graduate,No,Medium Income,3273,1820,5093,81,360,1,Urban,Y,Outlier
+LP001322,Male,No,0,Graduate,No,Medium Income,4133,0,4133,122,360,1,Semiurban,Y,Outlier
+LP001325,Male,No,0,Not Graduate,No,Medium Income,3620,0,3620,25,120,1,Semiurban,Y,Outlier
+LP001326,Male,No,0,Graduate,No,Medium Income,6782,0,6782,128,360,1,Urban,N,Normal
+LP001327,Female,Yes,0,Graduate,No,Medium Income,2484,2302,4786,137,360,1,Semiurban,Y,Outlier
+LP001333,Male,Yes,0,Graduate,No,Low Income,1977,997,2974,50,360,1,Semiurban,Y,Outlier
+LP001334,Male,Yes,0,Not Graduate,No,Medium Income,4188,0,4188,115,180,1,Semiurban,Y,Outlier
+LP001343,Male,Yes,0,Graduate,No,Medium Income,1759,3541,5300,131,360,1,Semiurban,Y,Outlier
+LP001345,Male,Yes,2,Not Graduate,No,Medium Income,4288,3263,7551,133,180,1,Urban,Y,Outlier
+LP001349,Male,No,0,Graduate,No,Medium Income,4843,3806,8649,151,360,1,Semiurban,Y,Outlier
+LP001350,Male,Yes,0,Graduate,No,High Income,13650,0,13650,128,360,1,Urban,Y,Outlier
+LP001356,Male,Yes,0,Graduate,No,Medium Income,4652,3583,8235,128,360,1,Semiurban,Y,Outlier
+LP001357,Male,Yes,0,Graduate,No,Medium Income,3816,754,4570,160,360,1,Urban,Y,Outlier
+LP001367,Male,Yes,1,Graduate,No,Medium Income,3052,1030,4082,100,360,1,Urban,Y,Outlier
+LP001369,Male,Yes,2,Graduate,No,High Income,11417,1126,12543,225,360,1,Urban,Y,Outlier
+LP001370,Male,No,0,Not Graduate,No,Medium Income,7333,0,7333,120,360,1,Rural,N,Normal
+LP001379,Male,Yes,2,Graduate,No,Medium Income,3800,3600,7400,216,360,0,Urban,N,Outlier
+LP001384,Male,Yes,3,Not Graduate,No,Low Income,2071,754,2825,94,480,1,Semiurban,Y,Outlier
+LP001385,Male,No,0,Graduate,No,Medium Income,5316,0,5316,136,360,1,Urban,Y,Outlier
+LP001387,Female,Yes,0,Graduate,No,Medium Income,2929,2333,5262,139,360,1,Semiurban,Y,Outlier
+LP001391,Male,Yes,0,Not Graduate,No,Medium Income,3572,4114,7686,152,360,0,Rural,N,Outlier
+LP001392,Female,No,1,Graduate,Yes,Medium Income,7451,0,7451,128,360,1,Semiurban,Y,Normal
+LP001398,Male,No,0,Graduate,No,Medium Income,5050,0,5050,118,360,1,Semiurban,Y,Outlier
+LP001401,Male,Yes,1,Graduate,No,High Income,14583,0,14583,185,180,1,Rural,Y,Outlier
+LP001404,Female,Yes,0,Graduate,No,Medium Income,3167,2283,5450,154,360,1,Semiurban,Y,Outlier
+LP001405,Male,Yes,1,Graduate,No,Medium Income,2214,1398,3612,85,360,1,Urban,Y,Outlier
+LP001421,Male,Yes,0,Graduate,No,Medium Income,5568,2142,7710,175,360,1,Rural,N,Outlier
+LP001422,Female,No,0,Graduate,No,High Income,10408,0,10408,259,360,1,Urban,Y,Outlier
+LP001426,Male,Yes,0,Graduate,No,Medium Income,5667,2667,8334,180,360,1,Rural,Y,Outlier
+LP001430,Female,No,0,Graduate,No,Medium Income,4166,0,4166,44,360,1,Semiurban,Y,Outlier
+LP001431,Female,No,0,Graduate,No,High Income,2137,8980,11117,137,360,0,Semiurban,Y,Outlier
+LP001432,Male,Yes,2,Graduate,No,Low Income,2957,0,2957,81,360,1,Semiurban,Y,Outlier
+LP001439,Male,Yes,0,Not Graduate,No,Medium Income,4300,2014,6314,194,360,1,Rural,Y,Outlier
+LP001443,Female,No,0,Graduate,No,Medium Income,3692,0,3692,93,360,1,Rural,Y,Outlier
+LP001448,Male,Yes,3,Graduate,No,High Income,23803,0,23803,370,360,1,Rural,Y,Outlier
+LP001449,Male,No,0,Graduate,No,Medium Income,3865,1640,5505,128,360,1,Rural,Y,Outlier
+LP001451,Male,Yes,1,Graduate,Yes,High Income,10513,3850,14363,160,180,0,Urban,N,Outlier
+LP001465,Male,Yes,0,Graduate,No,Medium Income,6080,2569,8649,182,360,1,Rural,N,Normal
+LP001469,Male,No,0,Graduate,Yes,High Income,20166,0,20166,650,480,1,Urban,Y,Outlier
+LP001473,Male,No,0,Graduate,No,Medium Income,2014,1929,3943,74,360,1,Urban,Y,Outlier
+LP001478,Male,No,0,Graduate,No,Low Income,2718,0,2718,70,360,1,Semiurban,Y,Outlier
+LP001482,Male,Yes,0,Graduate,Yes,Medium Income,3459,0,3459,25,120,1,Semiurban,Y,Outlier
+LP001487,Male,No,0,Graduate,No,Medium Income,4895,0,4895,102,360,1,Semiurban,Y,Outlier
+LP001488,Male,Yes,3,Graduate,No,High Income,4000,7750,11750,290,360,1,Semiurban,N,Outlier
+LP001489,Female,Yes,0,Graduate,No,Medium Income,4583,0,4583,84,360,1,Rural,N,Outlier
+LP001491,Male,Yes,2,Graduate,Yes,Medium Income,3316,3500,6816,88,360,1,Urban,Y,Outlier
+LP001492,Male,No,0,Graduate,No,High Income,14999,0,14999,242,360,0,Semiurban,N,Outlier
+LP001493,Male,Yes,2,Not Graduate,No,Medium Income,4200,1430,5630,129,360,1,Rural,N,Outlier
+LP001497,Male,Yes,2,Graduate,No,Medium Income,5042,2083,7125,185,360,1,Rural,N,Outlier
+LP001498,Male,No,0,Graduate,No,Medium Income,5417,0,5417,168,360,1,Urban,Y,Outlier
+LP001504,Male,No,0,Graduate,Yes,Medium Income,6950,0,6950,175,180,1,Semiurban,Y,Normal
+LP001507,Male,Yes,0,Graduate,No,Medium Income,2698,2034,4732,122,360,1,Semiurban,Y,Outlier
+LP001508,Male,Yes,2,Graduate,No,High Income,11757,0,11757,187,180,1,Urban,Y,Outlier
+LP001514,Female,Yes,0,Graduate,No,Medium Income,2330,4486,6816,100,360,1,Semiurban,Y,Outlier
+LP001516,Female,Yes,2,Graduate,No,High Income,14866,0,14866,70,360,1,Urban,Y,Outlier
+LP001518,Male,Yes,1,Graduate,No,Low Income,1538,1425,2963,30,360,1,Urban,Y,Outlier
+LP001519,Female,No,0,Graduate,No,High Income,10000,1666,11666,225,360,1,Rural,N,Normal
+LP001520,Male,Yes,0,Graduate,No,Medium Income,4860,830,5690,125,360,1,Semiurban,Y,Outlier
+LP001528,Male,No,0,Graduate,No,Medium Income,6277,0,6277,118,360,0,Rural,N,Normal
+LP001529,Male,Yes,0,Graduate,Yes,Medium Income,2577,3750,6327,152,360,1,Rural,Y,Outlier
+LP001531,Male,No,0,Graduate,No,High Income,9166,0,9166,244,360,1,Urban,N,Normal
+LP001532,Male,Yes,2,Not Graduate,No,Low Income,2281,0,2281,113,360,1,Rural,N,Outlier
+LP001535,Male,No,0,Graduate,No,Medium Income,3254,0,3254,50,360,1,Urban,Y,Outlier
+LP001536,Male,Yes,3,Graduate,No,High Income,39999,0,39999,600,180,0,Semiurban,Y,Outlier
+LP001541,Male,Yes,1,Graduate,No,Medium Income,6000,0,6000,160,360,1,Rural,Y,Normal
+LP001543,Male,Yes,1,Graduate,No,High Income,9538,0,9538,187,360,1,Urban,Y,Normal
+LP001546,Male,No,0,Graduate,No,Medium Income,2980,2083,5063,120,360,1,Rural,Y,Outlier
+LP001552,Male,Yes,0,Graduate,No,High Income,4583,5625,10208,255,360,1,Semiurban,Y,Outlier
+LP001560,Male,Yes,0,Not Graduate,No,Low Income,1863,1041,2904,98,360,1,Semiurban,Y,Outlier
+LP001562,Male,Yes,0,Graduate,No,Medium Income,7933,0,7933,275,360,1,Urban,N,Normal
+LP001565,Male,Yes,1,Graduate,No,Medium Income,3089,1280,4369,121,360,0,Semiurban,N,Outlier
+LP001570,Male,Yes,2,Graduate,No,Medium Income,4167,1447,5614,158,360,1,Rural,Y,Outlier
+LP001572,Male,Yes,0,Graduate,No,High Income,9323,0,9323,75,180,1,Urban,Y,Normal
+LP001574,Male,Yes,0,Graduate,No,Medium Income,3707,3166,6873,182,360,1,Rural,Y,Outlier
+LP001577,Female,Yes,0,Graduate,No,Medium Income,4583,0,4583,112,360,1,Rural,N,Outlier
+LP001578,Male,Yes,0,Graduate,No,Medium Income,2439,3333,5772,129,360,1,Rural,Y,Outlier
+LP001579,Male,No,0,Graduate,No,Low Income,2237,0,2237,63,480,0,Semiurban,N,Outlier
+LP001580,Male,Yes,2,Graduate,No,Medium Income,8000,0,8000,200,360,1,Semiurban,Y,Normal
+LP001581,Male,Yes,0,Not Graduate,No,Medium Income,1820,1769,3589,95,360,1,Rural,Y,Outlier
+LP001585,Male,Yes,3,Graduate,No,High Income,51763,0,51763,700,300,1,Urban,Y,Outlier
+LP001586,Male,Yes,3,Not Graduate,No,Medium Income,3522,0,3522,81,180,1,Rural,N,Outlier
+LP001594,Male,Yes,0,Graduate,No,High Income,5708,5625,11333,187,360,1,Semiurban,Y,Outlier
+LP001603,Male,Yes,0,Not Graduate,Yes,Medium Income,4344,736,5080,87,360,1,Semiurban,N,Outlier
+LP001606,Male,Yes,0,Graduate,No,Medium Income,3497,1964,5461,116,360,1,Rural,Y,Outlier
+LP001608,Male,Yes,2,Graduate,No,Medium Income,2045,1619,3664,101,360,1,Rural,Y,Outlier
+LP001610,Male,Yes,3,Graduate,No,High Income,5516,11300,16816,495,360,0,Semiurban,N,Outlier
+LP001616,Male,Yes,1,Graduate,No,Medium Income,3750,0,3750,116,360,1,Semiurban,Y,Outlier
+LP001630,Male,No,0,Not Graduate,No,Medium Income,2333,1451,3784,102,480,0,Urban,N,Outlier
+LP001633,Male,Yes,1,Graduate,No,High Income,6400,7250,13650,180,360,0,Urban,N,Normal
+LP001634,Male,No,0,Graduate,No,Medium Income,1916,5063,6979,67,360,1,Rural,N,Outlier
+LP001636,Male,Yes,0,Graduate,No,Medium Income,4600,0,4600,73,180,1,Semiurban,Y,Outlier
+LP001637,Male,Yes,1,Graduate,No,High Income,33846,0,33846,260,360,1,Semiurban,N,Outlier
+LP001639,Female,Yes,0,Graduate,No,Medium Income,3625,0,3625,108,360,1,Semiurban,Y,Outlier
+LP001640,Male,Yes,0,Graduate,Yes,High Income,39147,4750,43897,120,360,1,Semiurban,Y,Outlier
+LP001641,Male,Yes,1,Graduate,Yes,Low Income,2178,0,2178,66,300,0,Rural,N,Outlier
+LP001643,Male,Yes,0,Graduate,No,Medium Income,2383,2138,4521,58,360,1,Rural,Y,Outlier
+LP001644,Male,Yes,0,Graduate,Yes,Medium Income,674,5296,5970,168,360,1,Rural,Y,Outlier
+LP001647,Male,Yes,0,Graduate,No,High Income,9328,0,9328,188,180,1,Rural,Y,Normal
+LP001653,Male,No,0,Not Graduate,No,Medium Income,4885,0,4885,48,360,1,Rural,Y,Outlier
+LP001656,Male,No,0,Graduate,No,High Income,12000,0,12000,164,360,1,Semiurban,N,Outlier
+LP001657,Male,Yes,0,Not Graduate,No,Medium Income,6033,0,6033,160,360,1,Urban,N,Normal
+LP001658,Male,No,0,Graduate,No,Medium Income,3858,0,3858,76,360,1,Semiurban,Y,Outlier
+LP001664,Male,No,0,Graduate,No,Medium Income,4191,0,4191,120,360,1,Rural,Y,Outlier
+LP001665,Male,Yes,1,Graduate,No,Medium Income,3125,2583,5708,170,360,1,Semiurban,N,Outlier
+LP001666,Male,No,0,Graduate,No,High Income,8333,3750,12083,187,360,1,Rural,Y,Normal
+LP001669,Female,No,0,Not Graduate,No,Medium Income,1907,2365,4272,120,360,1,Urban,Y,Outlier
+LP001671,Female,Yes,0,Graduate,No,Medium Income,3416,2816,6232,113,360,1,Semiurban,Y,Outlier
+LP001673,Male,No,0,Graduate,Yes,High Income,11000,0,11000,83,360,1,Urban,N,Outlier
+LP001674,Male,Yes,1,Not Graduate,No,Medium Income,2600,2500,5100,90,360,1,Semiurban,Y,Outlier
+LP001677,Male,No,2,Graduate,No,Medium Income,4923,0,4923,166,360,0,Semiurban,Y,Outlier
+LP001682,Male,Yes,3,Not Graduate,No,Medium Income,3992,0,3992,128,180,1,Urban,N,Outlier
+LP001688,Male,Yes,1,Not Graduate,No,Medium Income,3500,1083,4583,135,360,1,Urban,Y,Outlier
+LP001691,Male,Yes,2,Not Graduate,No,Medium Income,3917,0,3917,124,360,1,Semiurban,Y,Outlier
+LP001692,Female,No,0,Not Graduate,No,Medium Income,4408,0,4408,120,360,1,Semiurban,Y,Outlier
+LP001693,Female,No,0,Graduate,No,Medium Income,3244,0,3244,80,360,1,Urban,Y,Outlier
+LP001698,Male,No,0,Not Graduate,No,Medium Income,3975,2531,6506,55,360,1,Rural,Y,Outlier
+LP001699,Male,No,0,Graduate,No,Low Income,2479,0,2479,59,360,1,Urban,Y,Outlier
+LP001702,Male,No,0,Graduate,No,Medium Income,3418,0,3418,127,360,1,Semiurban,N,Outlier
+LP001708,Female,No,0,Graduate,No,High Income,10000,0,10000,214,360,1,Semiurban,N,Normal
+LP001711,Male,Yes,3,Graduate,No,Medium Income,3430,1250,4680,128,360,0,Semiurban,N,Outlier
+LP001713,Male,Yes,1,Graduate,Yes,Medium Income,7787,0,7787,240,360,1,Urban,Y,Normal
+LP001715,Male,Yes,3,Not Graduate,Yes,Medium Income,5703,0,5703,130,360,1,Rural,Y,Outlier
+LP001716,Male,Yes,0,Graduate,No,Medium Income,3173,3021,6194,137,360,1,Urban,Y,Outlier
+LP001720,Male,Yes,3,Not Graduate,No,Medium Income,3850,983,4833,100,360,1,Semiurban,Y,Outlier
+LP001722,Male,Yes,0,Graduate,No,Low Income,150,1800,1950,135,360,1,Rural,N,Outlier
+LP001726,Male,Yes,0,Graduate,No,Medium Income,3727,1775,5502,131,360,1,Semiurban,Y,Outlier
+LP001732,Male,Yes,2,Graduate,No,Medium Income,5000,0,5000,72,360,0,Semiurban,N,Outlier
+LP001734,Female,Yes,2,Graduate,No,Medium Income,4283,2383,6666,127,360,1,Semiurban,Y,Outlier
+LP001736,Male,Yes,0,Graduate,No,Low Income,2221,0,2221,60,360,0,Urban,N,Outlier
+LP001743,Male,Yes,2,Graduate,No,Medium Income,4009,1717,5726,116,360,1,Semiurban,Y,Outlier
+LP001744,Male,No,0,Graduate,No,Medium Income,2971,2791,5762,144,360,1,Semiurban,Y,Outlier
+LP001749,Male,Yes,0,Graduate,No,Medium Income,7578,1010,8588,175,360,1,Semiurban,Y,Normal
+LP001750,Male,Yes,0,Graduate,No,Medium Income,6250,0,6250,128,360,1,Semiurban,Y,Normal
+LP001751,Male,Yes,0,Graduate,No,Medium Income,3250,0,3250,170,360,1,Rural,N,Outlier
+LP001754,Male,Yes,0,Not Graduate,Yes,Medium Income,4735,0,4735,138,360,1,Urban,N,Outlier
+LP001758,Male,Yes,2,Graduate,No,Medium Income,6250,1695,7945,210,360,1,Semiurban,Y,Normal
+LP001760,Male,Yes,0,Graduate,No,Medium Income,4758,0,4758,158,480,1,Semiurban,Y,Outlier
+LP001761,Male,No,0,Graduate,Yes,Medium Income,6400,0,6400,200,360,1,Rural,Y,Normal
+LP001765,Male,Yes,1,Graduate,No,Medium Income,2491,2054,4545,104,360,1,Semiurban,Y,Outlier
+LP001768,Male,Yes,0,Graduate,No,Medium Income,3716,0,3716,42,180,1,Rural,Y,Outlier
+LP001770,Male,No,0,Not Graduate,No,Medium Income,3189,2598,5787,120,360,1,Rural,Y,Outlier
+LP001776,Female,No,0,Graduate,No,Medium Income,8333,0,8333,280,360,1,Semiurban,Y,Normal
+LP001778,Male,Yes,1,Graduate,No,Medium Income,3155,1779,4934,140,360,1,Semiurban,Y,Outlier
+LP001784,Male,Yes,1,Graduate,No,Medium Income,5500,1260,6760,170,360,1,Rural,Y,Outlier
+LP001786,Male,Yes,0,Graduate,No,Medium Income,5746,0,5746,255,360,1,Urban,N,Outlier
+LP001788,Female,No,0,Graduate,Yes,Medium Income,3463,0,3463,122,360,1,Urban,Y,Outlier
+LP001790,Female,No,1,Graduate,No,Medium Income,3812,0,3812,112,360,1,Rural,Y,Outlier
+LP001792,Male,Yes,1,Graduate,No,Medium Income,3315,0,3315,96,360,1,Semiurban,Y,Outlier
+LP001798,Male,Yes,2,Graduate,No,High Income,5819,5000,10819,120,360,1,Rural,Y,Normal
+LP001800,Male,Yes,1,Not Graduate,No,Medium Income,2510,1983,4493,140,180,1,Urban,N,Outlier
+LP001806,Male,No,0,Graduate,No,Medium Income,2965,5701,8666,155,60,1,Urban,Y,Outlier
+LP001807,Male,Yes,2,Graduate,Yes,Medium Income,6250,1300,7550,108,360,1,Rural,Y,Normal
+LP001811,Male,Yes,0,Not Graduate,No,Medium Income,3406,4417,7823,123,360,1,Semiurban,Y,Outlier
+LP001813,Male,No,0,Graduate,Yes,High Income,6050,4333,10383,120,180,1,Urban,N,Normal
+LP001814,Male,Yes,2,Graduate,No,High Income,9703,0,9703,112,360,1,Urban,Y,Normal
+LP001819,Male,Yes,1,Not Graduate,No,Medium Income,6608,0,6608,137,180,1,Urban,Y,Normal
+LP001824,Male,Yes,1,Graduate,No,Medium Income,2882,1843,4725,123,480,1,Semiurban,Y,Outlier
+LP001825,Male,Yes,0,Graduate,No,Medium Income,1809,1868,3677,90,360,1,Urban,Y,Outlier
+LP001835,Male,Yes,0,Not Graduate,No,Medium Income,1668,3890,5558,201,360,0,Semiurban,N,Outlier
+LP001836,Female,No,2,Graduate,No,Medium Income,3427,0,3427,138,360,1,Urban,N,Outlier
+LP001841,Male,No,0,Not Graduate,Yes,Medium Income,2583,2167,4750,104,360,1,Rural,Y,Outlier
+LP001843,Male,Yes,1,Not Graduate,No,High Income,2661,7101,9762,279,180,1,Semiurban,Y,Outlier
+LP001844,Male,No,0,Graduate,Yes,High Income,16250,0,16250,192,360,0,Urban,N,Outlier
+LP001846,Female,No,3,Graduate,No,Medium Income,3083,0,3083,255,360,1,Rural,Y,Outlier
+LP001849,Male,No,0,Not Graduate,No,Medium Income,6045,0,6045,115,360,0,Rural,N,Normal
+LP001854,Male,Yes,3,Graduate,No,Medium Income,5250,0,5250,94,360,1,Urban,N,Outlier
+LP001859,Male,Yes,0,Graduate,No,High Income,14683,2100,16783,304,360,1,Rural,N,Outlier
+LP001864,Male,Yes,3,Not Graduate,No,Medium Income,4931,0,4931,128,360,1,Semiurban,N,Outlier
+LP001865,Male,Yes,1,Graduate,No,High Income,6083,4250,10333,330,360,1,Urban,Y,Normal
+LP001868,Male,No,0,Graduate,No,Medium Income,2060,2209,4269,134,360,1,Semiurban,Y,Outlier
+LP001870,Female,No,1,Graduate,No,Medium Income,3481,0,3481,155,36,1,Semiurban,N,Outlier
+LP001871,Female,No,0,Graduate,No,Medium Income,7200,0,7200,120,360,1,Rural,Y,Normal
+LP001872,Male,No,0,Graduate,Yes,Medium Income,5166,0,5166,128,360,1,Semiurban,Y,Outlier
+LP001875,Male,No,0,Graduate,No,Medium Income,4095,3447,7542,151,360,1,Rural,Y,Outlier
+LP001877,Male,Yes,2,Graduate,No,Medium Income,4708,1387,6095,150,360,1,Semiurban,Y,Outlier
+LP001882,Male,Yes,3,Graduate,No,Medium Income,4333,1811,6144,160,360,0,Urban,Y,Outlier
+LP001883,Female,No,0,Graduate,No,Medium Income,3418,0,3418,135,360,1,Rural,N,Outlier
+LP001884,Female,No,1,Graduate,No,Medium Income,2876,1560,4436,90,360,1,Urban,Y,Outlier
+LP001888,Female,No,0,Graduate,No,Medium Income,3237,0,3237,30,360,1,Urban,Y,Outlier
+LP001891,Male,Yes,0,Graduate,No,High Income,11146,0,11146,136,360,1,Urban,Y,Outlier
+LP001892,Male,No,0,Graduate,No,Medium Income,2833,1857,4690,126,360,1,Rural,Y,Outlier
+LP001894,Male,Yes,0,Graduate,No,Medium Income,2620,2223,4843,150,360,1,Semiurban,Y,Outlier
+LP001896,Male,Yes,2,Graduate,No,Medium Income,3900,0,3900,90,360,1,Semiurban,Y,Outlier
+LP001900,Male,Yes,1,Graduate,No,Medium Income,2750,1842,4592,115,360,1,Semiurban,Y,Outlier
+LP001903,Male,Yes,0,Graduate,No,Medium Income,3993,3274,7267,207,360,1,Semiurban,Y,Outlier
+LP001904,Male,Yes,0,Graduate,No,Medium Income,3103,1300,4403,80,360,1,Urban,Y,Outlier
+LP001907,Male,Yes,0,Graduate,No,High Income,14583,0,14583,436,360,1,Semiurban,Y,Outlier
+LP001908,Female,Yes,0,Not Graduate,No,Medium Income,4100,0,4100,124,360,1,Rural,Y,Outlier
+LP001910,Male,No,1,Not Graduate,Yes,Medium Income,4053,2426,6479,158,360,0,Urban,N,Outlier
+LP001914,Male,Yes,0,Graduate,No,Medium Income,3927,800,4727,112,360,1,Semiurban,Y,Outlier
+LP001915,Male,Yes,2,Graduate,No,Medium Income,2301,986,3287,78,180,1,Urban,Y,Outlier
+LP001917,Female,No,0,Graduate,No,Medium Income,1811,1666,3477,54,360,1,Urban,Y,Outlier
+LP001922,Male,Yes,0,Graduate,No,High Income,20667,0,20667,128,360,1,Rural,N,Outlier
+LP001924,Male,No,0,Graduate,No,Medium Income,3158,3053,6211,89,360,1,Rural,Y,Outlier
+LP001925,Female,No,0,Graduate,Yes,Medium Income,2600,1717,4317,99,300,1,Semiurban,N,Outlier
+LP001926,Male,Yes,0,Graduate,No,Medium Income,3704,2000,5704,120,360,1,Rural,Y,Outlier
+LP001931,Female,No,0,Graduate,No,Medium Income,4124,0,4124,115,360,1,Semiurban,Y,Outlier
+LP001935,Male,No,0,Graduate,No,High Income,9508,0,9508,187,360,1,Rural,Y,Normal
+LP001936,Male,Yes,0,Graduate,No,Medium Income,3075,2416,5491,139,360,1,Rural,Y,Outlier
+LP001938,Male,Yes,2,Graduate,No,Medium Income,4400,0,4400,127,360,0,Semiurban,N,Outlier
+LP001940,Male,Yes,2,Graduate,No,Medium Income,3153,1560,4713,134,360,1,Urban,Y,Outlier
+LP001945,Female,No,0,Graduate,No,Medium Income,5417,0,5417,143,480,0,Urban,N,Outlier
+LP001947,Male,Yes,0,Graduate,No,Medium Income,2383,3334,5717,172,360,1,Semiurban,Y,Outlier
+LP001949,Male,Yes,3,Graduate,No,Medium Income,4416,1250,5666,110,360,1,Urban,Y,Outlier
+LP001953,Male,Yes,1,Graduate,No,Medium Income,6875,0,6875,200,360,1,Semiurban,Y,Normal
+LP001954,Female,Yes,1,Graduate,No,Medium Income,4666,0,4666,135,360,1,Urban,Y,Outlier
+LP001955,Female,No,0,Graduate,No,Medium Income,5000,2541,7541,151,480,1,Rural,N,Outlier
+LP001963,Male,Yes,1,Graduate,No,Medium Income,2014,2925,4939,113,360,1,Urban,N,Outlier
+LP001964,Male,Yes,0,Not Graduate,No,Medium Income,1800,2934,4734,93,360,0,Urban,N,Outlier
+LP001972,Male,Yes,0,Not Graduate,No,Medium Income,2875,1750,4625,105,360,1,Semiurban,Y,Outlier
+LP001974,Female,No,0,Graduate,No,Medium Income,5000,0,5000,132,360,1,Rural,Y,Outlier
+LP001977,Male,Yes,1,Graduate,No,Medium Income,1625,1803,3428,96,360,1,Urban,Y,Outlier
+LP001978,Male,No,0,Graduate,No,Medium Income,4000,2500,6500,140,360,1,Rural,Y,Outlier
+LP001990,Male,No,0,Not Graduate,No,Low Income,2000,0,2000,128,360,1,Urban,N,Outlier
+LP001993,Female,No,0,Graduate,No,Medium Income,3762,1666,5428,135,360,1,Rural,Y,Outlier
+LP001994,Female,No,0,Graduate,No,Medium Income,2400,1863,4263,104,360,0,Urban,N,Outlier
+LP001996,Male,No,0,Graduate,No,High Income,20233,0,20233,480,360,1,Rural,N,Outlier
+LP001998,Male,Yes,2,Not Graduate,No,Medium Income,7667,0,7667,185,360,1,Rural,Y,Normal
+LP002002,Female,No,0,Graduate,No,Low Income,2917,0,2917,84,360,1,Semiurban,Y,Outlier
+LP002004,Male,No,0,Not Graduate,No,Medium Income,2927,2405,5332,111,360,1,Semiurban,Y,Outlier
+LP002006,Female,No,0,Graduate,No,Low Income,2507,0,2507,56,360,1,Rural,Y,Outlier
+LP002008,Male,Yes,2,Graduate,Yes,Medium Income,5746,0,5746,144,84,1,Rural,Y,Outlier
+LP002024,Male,Yes,0,Graduate,No,Medium Income,2473,1843,4316,159,360,1,Rural,N,Outlier
+LP002031,Male,Yes,1,Not Graduate,No,Medium Income,3399,1640,5039,111,180,1,Urban,Y,Outlier
+LP002035,Male,Yes,2,Graduate,No,Medium Income,3717,0,3717,120,360,1,Semiurban,Y,Outlier
+LP002036,Male,Yes,0,Graduate,No,Medium Income,2058,2134,4192,88,360,1,Urban,Y,Outlier
+LP002043,Female,No,1,Graduate,No,Medium Income,3541,0,3541,112,360,1,Semiurban,Y,Outlier
+LP002050,Male,Yes,1,Graduate,Yes,High Income,10000,0,10000,155,360,1,Rural,N,Normal
+LP002051,Male,Yes,0,Graduate,No,Medium Income,2400,2167,4567,115,360,1,Semiurban,Y,Outlier
+LP002053,Male,Yes,3,Graduate,No,Medium Income,4342,189,4531,124,360,1,Semiurban,Y,Outlier
+LP002054,Male,Yes,2,Not Graduate,No,Medium Income,3601,1590,5191,128,360,1,Rural,Y,Outlier
+LP002055,Female,No,0,Graduate,No,Medium Income,3166,2985,6151,132,360,1,Rural,Y,Outlier
+LP002065,Male,Yes,3,Graduate,No,High Income,15000,0,15000,300,360,1,Rural,Y,Outlier
+LP002067,Male,Yes,1,Graduate,Yes,High Income,8666,4983,13649,376,360,0,Rural,N,Normal
+LP002068,Male,No,0,Graduate,No,Medium Income,4917,0,4917,130,360,0,Rural,Y,Outlier
+LP002082,Male,Yes,0,Graduate,Yes,Medium Income,5818,2160,7978,184,360,1,Semiurban,Y,Normal
+LP002086,Female,Yes,0,Graduate,No,Medium Income,4333,2451,6784,110,360,1,Urban,N,Outlier
+LP002087,Female,No,0,Graduate,No,Low Income,2500,0,2500,67,360,1,Urban,Y,Outlier
+LP002097,Male,No,1,Graduate,No,Medium Income,4384,1793,6177,117,360,1,Urban,Y,Outlier
+LP002098,Male,No,0,Graduate,No,Low Income,2935,0,2935,98,360,1,Semiurban,Y,Outlier
+LP002100,Male,No,0,Graduate,No,Low Income,2833,0,2833,71,360,1,Urban,Y,Outlier
+LP002101,Male,Yes,0,Graduate,No,High Income,63337,0,63337,490,180,1,Urban,Y,Outlier
+LP002103,Male,Yes,1,Graduate,Yes,High Income,9833,1833,11666,182,180,1,Urban,Y,Normal
+LP002106,Male,Yes,0,Graduate,Yes,High Income,5503,4490,9993,70,360,1,Semiurban,Y,Outlier
+LP002110,Male,Yes,1,Graduate,No,Medium Income,5250,688,5938,160,360,1,Rural,Y,Outlier
+LP002112,Male,Yes,2,Graduate,Yes,Medium Income,2500,4600,7100,176,360,1,Rural,Y,Outlier
+LP002113,Female,No,3,Not Graduate,No,Low Income,1830,0,1830,128,360,0,Urban,N,Outlier
+LP002114,Female,No,0,Graduate,No,Medium Income,4160,0,4160,71,360,1,Semiurban,Y,Outlier
+LP002115,Male,Yes,3,Not Graduate,No,Medium Income,2647,1587,4234,173,360,1,Rural,N,Outlier
+LP002116,Female,No,0,Graduate,No,Low Income,2378,0,2378,46,360,1,Rural,N,Outlier
+LP002119,Male,Yes,1,Not Graduate,No,Medium Income,4554,1229,5783,158,360,1,Urban,Y,Outlier
+LP002126,Male,Yes,3,Not Graduate,No,Medium Income,3173,0,3173,74,360,1,Semiurban,Y,Outlier
+LP002128,Male,Yes,2,Graduate,No,Medium Income,2583,2330,4913,125,360,1,Rural,Y,Outlier
+LP002129,Male,Yes,0,Graduate,No,Medium Income,2499,2458,4957,160,360,1,Semiurban,Y,Outlier
+LP002130,Male,Yes,0,Not Graduate,No,Medium Income,3523,3230,6753,152,360,0,Rural,N,Outlier
+LP002131,Male,Yes,2,Not Graduate,No,Medium Income,3083,2168,5251,126,360,1,Urban,Y,Outlier
+LP002137,Male,Yes,0,Graduate,No,High Income,6333,4583,10916,259,360,1,Semiurban,Y,Normal
+LP002138,Male,Yes,0,Graduate,No,Medium Income,2625,6250,8875,187,360,1,Rural,Y,Outlier
+LP002139,Male,Yes,0,Graduate,No,High Income,9083,0,9083,228,360,1,Semiurban,Y,Normal
+LP002140,Male,No,0,Graduate,No,High Income,8750,4167,12917,308,360,1,Rural,N,Normal
+LP002141,Male,Yes,3,Graduate,No,Medium Income,2666,2083,4749,95,360,1,Rural,Y,Outlier
+LP002142,Female,Yes,0,Graduate,Yes,Medium Income,5500,0,5500,105,360,0,Rural,N,Outlier
+LP002143,Female,Yes,0,Graduate,No,Low Income,2423,505,2928,130,360,1,Semiurban,Y,Outlier
+LP002144,Female,No,0,Graduate,No,Medium Income,3813,0,3813,116,180,1,Urban,Y,Outlier
+LP002149,Male,Yes,2,Graduate,No,High Income,8333,3167,11500,165,360,1,Rural,Y,Normal
+LP002151,Male,Yes,1,Graduate,No,Medium Income,3875,0,3875,67,360,1,Urban,N,Outlier
+LP002158,Male,Yes,0,Not Graduate,No,Medium Income,3000,1666,4666,100,480,0,Urban,N,Outlier
+LP002160,Male,Yes,3,Graduate,No,Medium Income,5167,3167,8334,200,360,1,Semiurban,Y,Outlier
+LP002161,Female,No,1,Graduate,No,Medium Income,4723,0,4723,81,360,1,Semiurban,N,Outlier
+LP002170,Male,Yes,2,Graduate,No,Medium Income,5000,3667,8667,236,360,1,Semiurban,Y,Outlier
+LP002175,Male,Yes,0,Graduate,No,Medium Income,4750,2333,7083,130,360,1,Urban,Y,Outlier
+LP002178,Male,Yes,0,Graduate,No,Medium Income,3013,3033,6046,95,300,1,Urban,Y,Outlier
+LP002180,Male,No,0,Graduate,Yes,Medium Income,6822,0,6822,141,360,1,Rural,Y,Normal
+LP002181,Male,No,0,Not Graduate,No,Medium Income,6216,0,6216,133,360,1,Rural,N,Normal
+LP002187,Male,No,0,Graduate,No,Low Income,2500,0,2500,96,480,1,Semiurban,N,Outlier
+LP002188,Male,No,0,Graduate,No,Medium Income,5124,0,5124,124,360,0,Rural,N,Outlier
+LP002190,Male,Yes,1,Graduate,No,Medium Income,6325,0,6325,175,360,1,Semiurban,Y,Normal
+LP002191,Male,Yes,0,Graduate,No,High Income,19730,5266,24996,570,360,1,Rural,N,Outlier
+LP002194,Female,No,0,Graduate,Yes,High Income,15759,0,15759,55,360,1,Semiurban,Y,Outlier
+LP002197,Male,Yes,2,Graduate,No,Medium Income,5185,0,5185,155,360,1,Semiurban,Y,Outlier
+LP002201,Male,Yes,2,Graduate,Yes,High Income,9323,7873,17196,380,300,1,Rural,Y,Normal
+LP002205,Male,No,1,Graduate,No,Medium Income,3062,1987,5049,111,180,0,Urban,N,Outlier
+LP002209,Female,No,0,Graduate,No,Medium Income,2764,1459,4223,110,360,1,Urban,Y,Outlier
+LP002211,Male,Yes,0,Graduate,No,Medium Income,4817,923,5740,120,180,1,Urban,Y,Outlier
+LP002219,Male,Yes,3,Graduate,No,High Income,8750,4996,13746,130,360,1,Rural,Y,Normal
+LP002223,Male,Yes,0,Graduate,No,Medium Income,4310,0,4310,130,360,1,Semiurban,Y,Outlier
+LP002224,Male,No,0,Graduate,No,Medium Income,3069,0,3069,71,480,1,Urban,N,Outlier
+LP002225,Male,Yes,2,Graduate,No,Medium Income,5391,0,5391,130,360,1,Urban,Y,Outlier
+LP002226,Male,Yes,0,Graduate,No,Medium Income,3333,2500,5833,128,360,1,Semiurban,Y,Outlier
+LP002229,Male,No,0,Graduate,No,High Income,5941,4232,10173,296,360,1,Semiurban,Y,Normal
+LP002231,Female,No,0,Graduate,No,Medium Income,6000,0,6000,156,360,1,Urban,Y,Normal
+LP002234,Male,No,0,Graduate,Yes,Medium Income,7167,0,7167,128,360,1,Urban,Y,Normal
+LP002236,Male,Yes,2,Graduate,No,Medium Income,4566,0,4566,100,360,1,Urban,N,Outlier
+LP002237,Male,No,1,Graduate,No,Medium Income,3667,0,3667,113,180,1,Urban,Y,Outlier
+LP002239,Male,No,0,Not Graduate,No,Medium Income,2346,1600,3946,132,360,1,Semiurban,Y,Outlier
+LP002243,Male,Yes,0,Not Graduate,No,Medium Income,3010,3136,6146,128,360,0,Urban,N,Outlier
+LP002244,Male,Yes,0,Graduate,No,Medium Income,2333,2417,4750,136,360,1,Urban,Y,Outlier
+LP002250,Male,Yes,0,Graduate,No,Medium Income,5488,0,5488,125,360,1,Rural,Y,Outlier
+LP002255,Male,No,3,Graduate,No,High Income,9167,0,9167,185,360,1,Rural,Y,Normal
+LP002262,Male,Yes,3,Graduate,No,High Income,9504,0,9504,275,360,1,Rural,Y,Normal
+LP002263,Male,Yes,0,Graduate,No,Medium Income,2583,2115,4698,120,360,1,Urban,Y,Outlier
+LP002265,Male,Yes,2,Not Graduate,No,Medium Income,1993,1625,3618,113,180,1,Semiurban,Y,Outlier
+LP002266,Male,Yes,2,Graduate,No,Medium Income,3100,1400,4500,113,360,1,Urban,Y,Outlier
+LP002272,Male,Yes,2,Graduate,No,Medium Income,3276,484,3760,135,360,1,Semiurban,Y,Outlier
+LP002277,Female,No,0,Graduate,No,Medium Income,3180,0,3180,71,360,0,Urban,N,Outlier
+LP002281,Male,Yes,0,Graduate,No,Medium Income,3033,1459,4492,95,360,1,Urban,Y,Outlier
+LP002284,Male,No,0,Not Graduate,No,Medium Income,3902,1666,5568,109,360,1,Rural,Y,Outlier
+LP002287,Female,No,0,Graduate,No,Medium Income,1500,1800,3300,103,360,0,Semiurban,N,Outlier
+LP002288,Male,Yes,2,Not Graduate,No,Low Income,2889,0,2889,45,180,0,Urban,N,Outlier
+LP002296,Male,No,0,Not Graduate,No,Low Income,2755,0,2755,65,300,1,Rural,N,Outlier
+LP002297,Male,No,0,Graduate,No,High Income,2500,20000,22500,103,360,1,Semiurban,Y,Outlier
+LP002300,Female,No,0,Not Graduate,No,Low Income,1963,0,1963,53,360,1,Semiurban,Y,Outlier
+LP002301,Female,No,0,Graduate,Yes,Medium Income,7441,0,7441,194,360,1,Rural,N,Normal
+LP002305,Female,No,0,Graduate,No,Medium Income,4547,0,4547,115,360,1,Semiurban,Y,Outlier
+LP002308,Male,Yes,0,Not Graduate,No,Medium Income,2167,2400,4567,115,360,1,Urban,Y,Outlier
+LP002314,Female,No,0,Not Graduate,No,Low Income,2213,0,2213,66,360,1,Rural,Y,Outlier
+LP002315,Male,Yes,1,Graduate,No,Medium Income,8300,0,8300,152,300,0,Semiurban,N,Normal
+LP002317,Male,Yes,3,Graduate,No,High Income,81000,0,81000,360,360,0,Rural,N,Outlier
+LP002318,Female,No,1,Not Graduate,Yes,Medium Income,3867,0,3867,62,360,1,Semiurban,N,Outlier
+LP002319,Male,Yes,0,Graduate,No,Medium Income,6256,0,6256,160,360,1,Urban,Y,Normal
+LP002328,Male,Yes,0,Not Graduate,No,Medium Income,6096,0,6096,218,360,0,Rural,N,Normal
+LP002332,Male,Yes,0,Not Graduate,No,Medium Income,2253,2033,4286,110,360,1,Rural,Y,Outlier
+LP002335,Female,Yes,0,Not Graduate,No,Medium Income,2149,3237,5386,178,360,0,Semiurban,N,Outlier
+LP002337,Female,No,0,Graduate,No,Low Income,2995,0,2995,60,360,1,Urban,Y,Outlier
+LP002341,Female,No,1,Graduate,No,Low Income,2600,0,2600,160,360,1,Urban,N,Outlier
+LP002342,Male,Yes,2,Graduate,Yes,High Income,1600,20000,21600,239,360,1,Urban,N,Outlier
+LP002345,Male,Yes,0,Graduate,No,Medium Income,1025,2773,3798,112,360,1,Rural,Y,Outlier
+LP002347,Male,Yes,0,Graduate,No,Medium Income,3246,1417,4663,138,360,1,Semiurban,Y,Outlier
+LP002348,Male,Yes,0,Graduate,No,Medium Income,5829,0,5829,138,360,1,Rural,Y,Normal
+LP002357,Female,No,0,Not Graduate,No,Low Income,2720,0,2720,80,360,0,Urban,N,Outlier
+LP002361,Male,Yes,0,Graduate,No,Medium Income,1820,1719,3539,100,360,1,Urban,Y,Outlier
+LP002362,Male,Yes,1,Graduate,No,Medium Income,7250,1667,8917,110,360,0,Urban,N,Normal
+LP002364,Male,Yes,0,Graduate,No,High Income,14880,0,14880,96,360,1,Semiurban,Y,Outlier
+LP002366,Male,Yes,0,Graduate,No,Medium Income,2666,4300,6966,121,360,1,Rural,Y,Outlier
+LP002367,Female,No,1,Not Graduate,No,Medium Income,4606,0,4606,81,360,1,Rural,N,Outlier
+LP002368,Male,Yes,2,Graduate,No,Medium Income,5935,0,5935,133,360,1,Semiurban,Y,Normal
+LP002369,Male,Yes,0,Graduate,No,Low Income,2920,16,2936,87,360,1,Rural,Y,Outlier
+LP002370,Male,No,0,Not Graduate,No,Low Income,2717,0,2717,60,180,1,Urban,Y,Outlier
+LP002377,Female,No,1,Graduate,Yes,Medium Income,8624,0,8624,150,360,1,Semiurban,Y,Normal
+LP002379,Male,No,0,Graduate,No,Medium Income,6500,0,6500,105,360,0,Rural,N,Normal
+LP002386,Male,No,0,Graduate,No,High Income,12876,0,12876,405,360,1,Semiurban,Y,Outlier
+LP002387,Male,Yes,0,Graduate,No,Medium Income,2425,2340,4765,143,360,1,Semiurban,Y,Outlier
+LP002390,Male,No,0,Graduate,No,Medium Income,3750,0,3750,100,360,1,Urban,Y,Outlier
+LP002393,Female,Yes,0,Graduate,No,High Income,10047,0,10047,128,240,1,Semiurban,Y,Normal
+LP002398,Male,No,0,Graduate,No,Medium Income,1926,1851,3777,50,360,1,Semiurban,Y,Outlier
+LP002401,Male,Yes,0,Graduate,No,Medium Income,2213,1125,3338,128,360,1,Urban,Y,Outlier
+LP002403,Male,No,0,Graduate,Yes,High Income,10416,0,10416,187,360,0,Urban,N,Outlier
+LP002407,Female,Yes,0,Not Graduate,Yes,Medium Income,7142,0,7142,138,360,1,Rural,Y,Normal
+LP002408,Male,No,0,Graduate,No,Medium Income,3660,5064,8724,187,360,1,Semiurban,Y,Outlier
+LP002409,Male,Yes,0,Graduate,No,High Income,7901,1833,9734,180,360,1,Rural,Y,Normal
+LP002418,Male,No,3,Not Graduate,No,Medium Income,4707,1993,6700,148,360,1,Semiurban,Y,Outlier
+LP002422,Male,No,1,Graduate,No,High Income,37719,0,37719,152,360,1,Semiurban,Y,Outlier
+LP002424,Male,Yes,0,Graduate,No,High Income,7333,8333,15666,175,300,1,Rural,Y,Normal
+LP002429,Male,Yes,1,Graduate,Yes,Medium Income,3466,1210,4676,130,360,1,Rural,Y,Outlier
+LP002434,Male,Yes,2,Not Graduate,No,Medium Income,4652,0,4652,110,360,1,Rural,Y,Outlier
+LP002435,Male,Yes,0,Graduate,No,Medium Income,3539,1376,4915,55,360,1,Rural,N,Outlier
+LP002443,Male,Yes,2,Graduate,No,Medium Income,3340,1710,5050,150,360,0,Rural,N,Outlier
+LP002444,Male,No,1,Not Graduate,Yes,Medium Income,2769,1542,4311,190,360,1,Semiurban,N,Outlier
+LP002446,Male,Yes,2,Not Graduate,No,Medium Income,2309,1255,3564,125,360,0,Rural,N,Outlier
+LP002447,Male,Yes,2,Not Graduate,No,Medium Income,1958,1456,3414,60,300,1,Urban,Y,Outlier
+LP002448,Male,Yes,0,Graduate,No,Medium Income,3948,1733,5681,149,360,0,Rural,N,Outlier
+LP002449,Male,Yes,0,Graduate,No,Medium Income,2483,2466,4949,90,180,0,Rural,Y,Outlier
+LP002453,Male,No,0,Graduate,Yes,Medium Income,7085,0,7085,84,360,1,Semiurban,Y,Normal
+LP002455,Male,Yes,2,Graduate,No,Medium Income,3859,0,3859,96,360,1,Semiurban,Y,Outlier
+LP002459,Male,Yes,0,Graduate,No,Medium Income,4301,0,4301,118,360,1,Urban,Y,Outlier
+LP002467,Male,Yes,0,Graduate,No,Medium Income,3708,2569,6277,173,360,1,Urban,N,Outlier
+LP002472,Male,No,2,Graduate,No,Medium Income,4354,0,4354,136,360,1,Rural,Y,Outlier
+LP002473,Male,Yes,0,Graduate,No,Medium Income,8334,0,8334,160,360,1,Semiurban,N,Normal
+LP002478,Male,Yes,0,Graduate,Yes,Medium Income,2083,4083,6166,160,360,1,Semiurban,Y,Outlier
+LP002484,Male,Yes,3,Graduate,No,Medium Income,7740,0,7740,128,180,1,Urban,Y,Normal
+LP002487,Male,Yes,0,Graduate,No,Medium Income,3015,2188,5203,153,360,1,Rural,Y,Outlier
+LP002489,Female,No,1,Not Graduate,No,Medium Income,5191,0,5191,132,360,1,Semiurban,Y,Outlier
+LP002493,Male,No,0,Graduate,No,Medium Income,4166,0,4166,98,360,0,Semiurban,N,Outlier
+LP002494,Male,No,0,Graduate,No,Medium Income,6000,0,6000,140,360,1,Rural,Y,Normal
+LP002500,Male,Yes,3,Not Graduate,No,Medium Income,2947,1664,4611,70,180,0,Urban,N,Outlier
+LP002501,Male,Yes,0,Graduate,No,High Income,16692,0,16692,110,360,1,Semiurban,Y,Outlier
+LP002502,Female,Yes,2,Not Graduate,No,Medium Income,210,2917,3127,98,360,1,Semiurban,Y,Outlier
+LP002505,Male,Yes,0,Graduate,No,Medium Income,4333,2451,6784,110,360,1,Urban,N,Outlier
+LP002515,Male,Yes,1,Graduate,Yes,Medium Income,3450,2079,5529,162,360,1,Semiurban,Y,Outlier
+LP002517,Male,Yes,1,Not Graduate,No,Medium Income,2653,1500,4153,113,180,0,Rural,N,Outlier
+LP002519,Male,Yes,3,Graduate,No,Medium Income,4691,0,4691,100,360,1,Semiurban,Y,Outlier
+LP002522,Female,No,0,Graduate,Yes,Low Income,2500,0,2500,93,360,1,Urban,Y,Outlier
+LP002524,Male,No,2,Graduate,No,High Income,5532,4648,10180,162,360,1,Rural,Y,Outlier
+LP002527,Male,Yes,2,Graduate,Yes,High Income,16525,1014,17539,150,360,1,Rural,Y,Outlier
+LP002529,Male,Yes,2,Graduate,No,Medium Income,6700,1750,8450,230,300,1,Semiurban,Y,Normal
+LP002530,Male,Yes,2,Graduate,No,Medium Income,2873,1872,4745,132,360,0,Semiurban,N,Outlier
+LP002531,Male,Yes,1,Graduate,Yes,High Income,16667,2250,18917,86,360,1,Semiurban,Y,Outlier
+LP002533,Male,Yes,2,Graduate,No,Medium Income,2947,1603,4550,128,360,1,Urban,N,Outlier
+LP002534,Female,No,0,Not Graduate,No,Medium Income,4350,0,4350,154,360,1,Rural,Y,Outlier
+LP002536,Male,Yes,3,Not Graduate,No,Medium Income,3095,0,3095,113,360,1,Rural,Y,Outlier
+LP002537,Male,Yes,0,Graduate,No,Medium Income,2083,3150,5233,128,360,1,Semiurban,Y,Outlier
+LP002541,Male,Yes,0,Graduate,No,High Income,10833,0,10833,234,360,1,Semiurban,Y,Outlier
+LP002543,Male,Yes,2,Graduate,No,Medium Income,8333,0,8333,246,360,1,Semiurban,Y,Normal
+LP002544,Male,Yes,1,Not Graduate,No,Medium Income,1958,2436,4394,131,360,1,Rural,Y,Outlier
+LP002545,Male,No,2,Graduate,No,Medium Income,3547,0,3547,80,360,0,Rural,N,Outlier
+LP002547,Male,Yes,1,Graduate,No,High Income,18333,0,18333,500,360,1,Urban,N,Outlier
+LP002555,Male,Yes,2,Graduate,Yes,Medium Income,4583,2083,6666,160,360,1,Semiurban,Y,Outlier
+LP002556,Male,No,0,Graduate,No,Low Income,2435,0,2435,75,360,1,Urban,N,Outlier
+LP002560,Male,No,0,Not Graduate,No,Medium Income,2699,2785,5484,96,360,1,Semiurban,Y,Outlier
+LP002562,Male,Yes,1,Not Graduate,No,Medium Income,5333,1131,6464,186,360,1,Urban,Y,Outlier
+LP002571,Male,No,0,Not Graduate,No,Medium Income,3691,0,3691,110,360,1,Rural,Y,Outlier
+LP002582,Female,No,0,Not Graduate,Yes,High Income,17263,0,17263,225,360,1,Semiurban,Y,Outlier
+LP002585,Male,Yes,0,Graduate,No,Medium Income,3597,2157,5754,119,360,0,Rural,N,Outlier
+LP002586,Female,Yes,1,Graduate,No,Medium Income,3326,913,4239,105,84,1,Semiurban,Y,Outlier
+LP002587,Male,Yes,0,Not Graduate,No,Medium Income,2600,1700,4300,107,360,1,Rural,Y,Outlier
+LP002588,Male,Yes,0,Graduate,No,Medium Income,4625,2857,7482,111,12,1,Urban,Y,Outlier
+LP002600,Male,Yes,1,Graduate,Yes,Low Income,2895,0,2895,95,360,1,Semiurban,Y,Outlier
+LP002602,Male,No,0,Graduate,No,High Income,6283,4416,10699,209,360,0,Rural,N,Normal
+LP002603,Female,No,0,Graduate,No,Medium Income,645,3683,4328,113,480,1,Rural,Y,Outlier
+LP002606,Female,No,0,Graduate,No,Medium Income,3159,0,3159,100,360,1,Semiurban,Y,Outlier
+LP002615,Male,Yes,2,Graduate,No,High Income,4865,5624,10489,208,360,1,Semiurban,Y,Outlier
+LP002618,Male,Yes,1,Not Graduate,No,High Income,4050,5302,9352,138,360,1,Rural,N,Outlier
+LP002619,Male,Yes,0,Not Graduate,No,Medium Income,3814,1483,5297,124,300,1,Semiurban,Y,Outlier
+LP002622,Male,Yes,2,Graduate,No,Medium Income,3510,4416,7926,243,360,1,Rural,Y,Outlier
+LP002624,Male,Yes,0,Graduate,No,High Income,20833,6667,27500,480,360,1,Urban,Y,Outlier
+LP002625,Male,No,0,Graduate,No,Medium Income,3583,0,3583,96,360,1,Urban,N,Outlier
+LP002626,Male,Yes,0,Graduate,Yes,Medium Income,2479,3013,5492,188,360,1,Urban,Y,Outlier
+LP002634,Female,No,1,Graduate,No,High Income,13262,0,13262,40,360,1,Urban,Y,Outlier
+LP002637,Male,No,0,Not Graduate,No,Medium Income,3598,1287,4885,100,360,1,Rural,N,Outlier
+LP002640,Male,Yes,1,Graduate,No,Medium Income,6065,2004,8069,250,360,1,Semiurban,Y,Normal
+LP002643,Male,Yes,2,Graduate,No,Medium Income,3283,2035,5318,148,360,1,Urban,Y,Outlier
+LP002648,Male,Yes,0,Graduate,No,Medium Income,2130,6666,8796,70,180,1,Semiurban,N,Outlier
+LP002652,Male,No,0,Graduate,No,High Income,5815,3666,9481,311,360,1,Rural,N,Normal
+LP002659,Male,Yes,3,Graduate,No,Medium Income,3466,3428,6894,150,360,1,Rural,Y,Outlier
+LP002670,Female,Yes,2,Graduate,No,Medium Income,2031,1632,3663,113,480,1,Semiurban,Y,Outlier
+LP002682,Male,Yes,0,Not Graduate,No,Medium Income,3074,1800,4874,123,360,0,Semiurban,N,Outlier
+LP002683,Male,No,0,Graduate,No,Medium Income,4683,1915,6598,185,360,1,Semiurban,N,Outlier
+LP002684,Female,No,0,Not Graduate,No,Medium Income,3400,0,3400,95,360,1,Rural,N,Outlier
+LP002689,Male,Yes,2,Not Graduate,No,Medium Income,2192,1742,3934,45,360,1,Semiurban,Y,Outlier
+LP002690,Male,No,0,Graduate,No,Low Income,2500,0,2500,55,360,1,Semiurban,Y,Outlier
+LP002692,Male,Yes,3,Graduate,Yes,Medium Income,5677,1424,7101,100,360,1,Rural,Y,Outlier
+LP002693,Male,Yes,2,Graduate,Yes,High Income,7948,7166,15114,480,360,1,Rural,Y,Normal
+LP002697,Male,No,0,Graduate,No,Medium Income,4680,2087,6767,128,360,1,Semiurban,N,Outlier
+LP002699,Male,Yes,2,Graduate,Yes,High Income,17500,0,17500,400,360,1,Rural,Y,Outlier
+LP002705,Male,Yes,0,Graduate,No,Medium Income,3775,0,3775,110,360,1,Semiurban,Y,Outlier
+LP002706,Male,Yes,1,Not Graduate,No,Medium Income,5285,1430,6715,161,360,0,Semiurban,Y,Outlier
+LP002714,Male,No,1,Not Graduate,No,Medium Income,2679,1302,3981,94,360,1,Semiurban,Y,Outlier
+LP002716,Male,No,0,Not Graduate,No,Medium Income,6783,0,6783,130,360,1,Semiurban,Y,Normal
+LP002717,Male,Yes,0,Graduate,No,Medium Income,1025,5500,6525,216,360,1,Rural,Y,Outlier
+LP002720,Male,Yes,3,Graduate,No,Medium Income,4281,0,4281,100,360,1,Urban,Y,Outlier
+LP002723,Male,No,2,Graduate,No,Medium Income,3588,0,3588,110,360,0,Rural,N,Outlier
+LP002729,Male,No,1,Graduate,No,High Income,11250,0,11250,196,360,1,Semiurban,N,Outlier
+LP002731,Female,No,0,Not Graduate,Yes,High Income,18165,0,18165,125,360,1,Urban,Y,Outlier
+LP002732,Male,No,0,Not Graduate,No,Medium Income,2550,2042,4592,126,360,1,Rural,Y,Outlier
+LP002734,Male,Yes,0,Graduate,No,High Income,6133,3906,10039,324,360,1,Urban,Y,Normal
+LP002738,Male,No,2,Graduate,No,Medium Income,3617,0,3617,107,360,1,Semiurban,Y,Outlier
+LP002739,Male,Yes,0,Not Graduate,No,Medium Income,2917,536,3453,66,360,1,Rural,N,Outlier
+LP002740,Male,Yes,3,Graduate,No,Medium Income,6417,0,6417,157,180,1,Rural,Y,Normal
+LP002741,Female,Yes,1,Graduate,No,Medium Income,4608,2845,7453,140,180,1,Semiurban,Y,Outlier
+LP002743,Female,No,0,Graduate,No,Low Income,2138,0,2138,99,360,0,Semiurban,N,Outlier
+LP002753,Female,No,1,Graduate,No,Medium Income,3652,0,3652,95,360,1,Semiurban,Y,Outlier
+LP002755,Male,Yes,1,Not Graduate,No,Medium Income,2239,2524,4763,128,360,1,Urban,Y,Outlier
+LP002757,Female,Yes,0,Not Graduate,No,Medium Income,3017,663,3680,102,360,1,Semiurban,Y,Outlier
+LP002767,Male,Yes,0,Graduate,No,Medium Income,2768,1950,4718,155,360,1,Rural,Y,Outlier
+LP002768,Male,No,0,Not Graduate,No,Medium Income,3358,0,3358,80,36,1,Semiurban,N,Outlier
+LP002772,Male,No,0,Graduate,No,Medium Income,2526,1783,4309,145,360,1,Rural,Y,Outlier
+LP002776,Female,No,0,Graduate,No,Medium Income,5000,0,5000,103,360,0,Semiurban,N,Outlier
+LP002777,Male,Yes,0,Graduate,No,Medium Income,2785,2016,4801,110,360,1,Rural,Y,Outlier
+LP002778,Male,Yes,2,Graduate,Yes,Medium Income,6633,0,6633,128,360,0,Rural,N,Normal
+LP002784,Male,Yes,1,Not Graduate,No,Medium Income,2492,2375,4867,128,360,1,Rural,Y,Outlier
+LP002785,Male,Yes,1,Graduate,No,Medium Income,3333,3250,6583,158,360,1,Urban,Y,Outlier
+LP002788,Male,Yes,0,Not Graduate,No,Medium Income,2454,2333,4787,181,360,0,Urban,N,Outlier
+LP002789,Male,Yes,0,Graduate,No,Medium Income,3593,4266,7859,132,180,0,Rural,N,Outlier
+LP002792,Male,Yes,1,Graduate,No,Medium Income,5468,1032,6500,26,360,1,Semiurban,Y,Outlier
+LP002794,Female,No,0,Graduate,No,Medium Income,2667,1625,4292,84,360,1,Urban,Y,Outlier
+LP002795,Male,Yes,3,Graduate,Yes,High Income,10139,0,10139,260,360,1,Semiurban,Y,Normal
+LP002798,Male,Yes,0,Graduate,No,Medium Income,3887,2669,6556,162,360,1,Semiurban,Y,Outlier
+LP002804,Female,Yes,0,Graduate,No,Medium Income,4180,2306,6486,182,360,1,Semiurban,Y,Outlier
+LP002807,Male,Yes,2,Not Graduate,No,Medium Income,3675,242,3917,108,360,1,Semiurban,Y,Outlier
+LP002813,Female,Yes,1,Graduate,Yes,High Income,19484,0,19484,600,360,1,Semiurban,Y,Outlier
+LP002820,Male,Yes,0,Graduate,No,Medium Income,5923,2054,7977,211,360,1,Rural,Y,Normal
+LP002821,Male,No,0,Not Graduate,Yes,Medium Income,5800,0,5800,132,360,1,Semiurban,Y,Normal
+LP002832,Male,Yes,2,Graduate,No,Medium Income,8799,0,8799,258,360,0,Urban,N,Normal
+LP002833,Male,Yes,0,Not Graduate,No,Medium Income,4467,0,4467,120,360,1,Rural,Y,Outlier
+LP002836,Male,No,0,Graduate,No,Medium Income,3333,0,3333,70,360,1,Urban,Y,Outlier
+LP002837,Male,Yes,3,Graduate,No,Medium Income,3400,2500,5900,123,360,0,Rural,N,Outlier
+LP002840,Female,No,0,Graduate,No,Low Income,2378,0,2378,9,360,1,Urban,N,Outlier
+LP002841,Male,Yes,0,Graduate,No,Medium Income,3166,2064,5230,104,360,0,Urban,N,Outlier
+LP002842,Male,Yes,1,Graduate,No,Medium Income,3417,1750,5167,186,360,1,Urban,Y,Outlier
+LP002847,Male,Yes,0,Graduate,No,Medium Income,5116,1451,6567,165,360,0,Urban,N,Outlier
+LP002855,Male,Yes,2,Graduate,No,High Income,16666,0,16666,275,360,1,Urban,Y,Outlier
+LP002862,Male,Yes,2,Not Graduate,No,Medium Income,6125,1625,7750,187,480,1,Semiurban,N,Normal
+LP002863,Male,Yes,3,Graduate,No,Medium Income,6406,0,6406,150,360,1,Semiurban,N,Normal
+LP002868,Male,Yes,2,Graduate,No,Medium Income,3159,461,3620,108,84,1,Urban,Y,Outlier
+LP002872,Male,Yes,0,Graduate,No,Medium Income,3087,2210,5297,136,360,0,Semiurban,N,Outlier
+LP002874,Male,No,0,Graduate,No,Medium Income,3229,2739,5968,110,360,1,Urban,Y,Outlier
+LP002877,Male,Yes,1,Graduate,No,Medium Income,1782,2232,4014,107,360,1,Rural,Y,Outlier
+LP002888,Male,No,0,Graduate,No,Medium Income,3182,2917,6099,161,360,1,Urban,Y,Outlier
+LP002892,Male,Yes,2,Graduate,No,Medium Income,6540,0,6540,205,360,1,Semiurban,Y,Normal
+LP002893,Male,No,0,Graduate,No,High Income,1836,33837,35673,90,360,1,Urban,N,Outlier
+LP002894,Female,Yes,0,Graduate,No,Medium Income,3166,0,3166,36,360,1,Semiurban,Y,Outlier
+LP002898,Male,Yes,1,Graduate,No,Low Income,1880,0,1880,61,360,1,Rural,N,Outlier
+LP002911,Male,Yes,1,Graduate,No,Medium Income,2787,1917,4704,146,360,0,Rural,N,Outlier
+LP002912,Male,Yes,1,Graduate,No,Medium Income,4283,3000,7283,172,84,1,Rural,N,Outlier
+LP002916,Male,Yes,0,Graduate,No,Medium Income,2297,1522,3819,104,360,1,Urban,Y,Outlier
+LP002917,Female,No,0,Not Graduate,No,Low Income,2165,0,2165,70,360,1,Semiurban,Y,Outlier
+LP002925,Male,No,0,Graduate,No,Medium Income,4750,0,4750,94,360,1,Semiurban,Y,Outlier
+LP002926,Male,Yes,2,Graduate,Yes,Low Income,2726,0,2726,106,360,0,Semiurban,N,Outlier
+LP002928,Male,Yes,0,Graduate,No,Medium Income,3000,3416,6416,56,180,1,Semiurban,Y,Outlier
+LP002931,Male,Yes,2,Graduate,Yes,Medium Income,6000,0,6000,205,240,1,Semiurban,N,Normal
+LP002933,Male,No,3,Graduate,Yes,High Income,9357,0,9357,292,360,1,Semiurban,Y,Normal
+LP002936,Male,Yes,0,Graduate,No,Medium Income,3859,3300,7159,142,180,1,Rural,Y,Outlier
+LP002938,Male,Yes,0,Graduate,Yes,High Income,16120,0,16120,260,360,1,Urban,Y,Outlier
+LP002940,Male,No,0,Not Graduate,No,Medium Income,3833,0,3833,110,360,1,Rural,Y,Outlier
+LP002941,Male,Yes,2,Not Graduate,Yes,Medium Income,6383,1000,7383,187,360,1,Rural,N,Normal
+LP002943,Male,No,0,Graduate,No,Low Income,2987,0,2987,88,360,0,Semiurban,N,Outlier
+LP002945,Male,Yes,0,Graduate,Yes,High Income,9963,0,9963,180,360,1,Rural,Y,Normal
+LP002948,Male,Yes,2,Graduate,No,Medium Income,5780,0,5780,192,360,1,Urban,Y,Outlier
+LP002949,Female,No,3,Graduate,No,High Income,416,41667,42083,350,180,1,Urban,N,Outlier
+LP002950,Male,Yes,0,Not Graduate,No,Medium Income,2894,2792,5686,155,360,1,Rural,Y,Outlier
+LP002953,Male,Yes,3,Graduate,No,Medium Income,5703,0,5703,128,360,1,Urban,Y,Outlier
+LP002958,Male,No,0,Graduate,No,Medium Income,3676,4301,7977,172,360,1,Rural,Y,Outlier
+LP002959,Female,Yes,1,Graduate,No,High Income,12000,0,12000,496,360,1,Semiurban,Y,Outlier
+LP002960,Male,Yes,0,Not Graduate,No,Medium Income,2400,3800,6200,128,180,1,Urban,N,Outlier
+LP002961,Male,Yes,1,Graduate,No,Medium Income,3400,2500,5900,173,360,1,Semiurban,Y,Outlier
+LP002964,Male,Yes,2,Not Graduate,No,Medium Income,3987,1411,5398,157,360,1,Rural,Y,Outlier
+LP002974,Male,Yes,0,Graduate,No,Medium Income,3232,1950,5182,108,360,1,Rural,Y,Outlier
+LP002978,Female,No,0,Graduate,No,Low Income,2900,0,2900,71,360,1,Rural,Y,Outlier
+LP002979,Male,Yes,3,Graduate,No,Medium Income,4106,0,4106,40,180,1,Rural,Y,Outlier
+LP002983,Male,Yes,1,Graduate,No,Medium Income,8072,240,8312,253,360,1,Urban,Y,Normal
+LP002984,Male,Yes,2,Graduate,No,Medium Income,7583,0,7583,187,360,1,Urban,Y,Normal
+LP002990,Female,No,0,Graduate,Yes,Medium Income,4583,0,4583,133,360,0,Semiurban,N,Outlier
